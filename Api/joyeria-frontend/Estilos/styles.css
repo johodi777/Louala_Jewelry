@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@400;600&display=swap');
+
+:root {
+  --oro: #d4af37;
+  --negro-profundo: #1a1a1a;
+  --blanco-elegante: #f8f6f0;
+  --gris-suave: #e5e5e5;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--blanco-elegante);
+  color: var(--negro-profundo);
+  scroll-behavior: smooth;
+}
+
+header {
+  background-color: #ffffff;
+  padding: 25px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--gris-suave);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: var(--oro);
+}
+
+nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: var(--negro-profundo);
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: var(--oro);
+}
+
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+    url('https://images.unsplash.com/photo-1600180758890-dfbdf117f12a');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.hero h2 {
+  font-size: 56px;
+  font-family: 'Playfair Display', serif;
+  color: var(--oro);
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 22px;
+  color: #f0f0f0;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: var(--oro);
+  color: white;
+  padding: 15px 35px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 50px;
+  transition: background 0.3s ease;
+}
+.btn:hover {
+  background-color: #c49b27;
+}
+
+.section {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.section h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: var(--oro);
+  margin-bottom: 40px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  justify-items: center;
+}
+
+.product {
+  background-color: white;
+  border: 1px solid var(--gris-suave);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+.product:hover {
+  transform: translateY(-10px);
+}
+.product img {
+  width: 100%;
+  height: auto;
+}
+.product h4 {
+  margin: 20px 0 10px;
+  font-size: 20px;
+}
+.product p {
+  color: #555;
+  padding: 0 20px 20px;
+}
+
+footer {
+  background-color: var(--negro-profundo);
+  color: #eee;
+  padding: 40px 20px;
+  text-align: center;
+}
+footer a {
+  color: var(--oro);
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25d366;
+  color: white;
+  font-size: 30px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 55px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+  z-index: 999;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.whatsapp-float:hover {
+  background-color: #1ebe5d;
+}
